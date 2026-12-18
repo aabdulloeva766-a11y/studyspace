@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Счета и карты — Apex Horizon Bank</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen flex flex-col">
+
+  <!-- Общая шапка рендерится из main.js -->
+  <nav id="site-navbar"></nav>
+
+  <!-- Заголовок раздела -->
+  <header class="bg-slate-950 text-white py-12 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto">
+      <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Каталог продуктов</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mt-2">Счета, вклады и банковские карты</h1>
+      <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
+        Подберите счёт для повседневных расходов, накопительный вклад с повышенной ставкой или карту с кэшбэком.
+      </p>
+    </div>
+  </header>
+
+  <!-- Основной контент -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-10 flex-1 w-full space-y-8">
+
+    <!-- Панель фильтров и поиска -->
+    <div class="bg-white rounded-xl border border-slate-200 p-4 sm:p-5 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div id="account-filters" class="flex flex-wrap gap-2"></div>
+
+      <div class="relative w-full md:w-72">
+        <i class="fa-solid fa-magnifying-glass text-slate-400 text-sm absolute left-3 top-1/2 -translate-y-1/2"></i>
+        <input
+          id="account-search"
+          type="text"
+          placeholder="Поиск по названию или условиям..."
+          class="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+      </div>
+    </div>
+
+    <!-- Сетка карточек счетов и карт -->
+    <section id="accounts-catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></section>
+
+  </main>
+
+  <!-- Подвал -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 py-8 px-4 text-center text-sm">
+    <p>&copy; 2026 Apex Horizon Bank. Все права защищены.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
